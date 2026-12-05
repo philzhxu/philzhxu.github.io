@@ -1,6 +1,6 @@
 # Reading List of Development Economics
 
-**Last updated:** 2026-11-22
+**Last updated:** 2026-12-05
 
 ## Growth
 
@@ -394,6 +394,8 @@ King, Gary, Jennifer Pan, and Margaret E. Roberts. 2017. How the Chinese governm
 
 Kung, James Kai-Sing, and Shuo Chen. 2011. "The Tragedy of the Nomenklatura Career Incentives and Political Radicalism During China's Great Leap Famine." *American Political Science Review* 105 (1):27-45. https://doi.org/10.1017/s0003055410000626
 
+Liu, Ernest, and David Y. Yang. 2026. "International Power." *Quarterly Journal of Economics*, advance online publication. https://doi.org/10.1093/qje/qjag061
+
 Liu, Hanzhang. 2024. "Meritocracy as Authoritarian Co-optation: Political Selection and Upward Mobility in China." *American Political Science Review* 118 (4): 1856–1872. https://doi.org/10.1017/s000305542300120x
 
 Lizzeri, Alessandro, and Nicola Persico. 2001. "The Provision of Public Goods Under Alternative Electoral Incentives." *American Economic Review* 91 (1): 225–239. https://doi.org/10.1257/aer.91.1.225
@@ -593,6 +595,8 @@ Nunn, Nathan. 2022. "On the Dynamics of Human Behavior: The Past, Present, and F
 Rubin, Jared. 2013. "Printing and Protestants: An Empirical Test of the Role of Printing in the Reformation." *Review of Economics and Statistics* 96 (2):270-286. https://doi.org/10.1162/rest_a_00368
 
 Seabright, Paul. 2026. "The Economics of Religion: A Review." *Annual Review of Economics* 18: 561–587. https://doi.org/10.1146/annurev-economics-051624-064410
+
+Shofia, Naila Maya. 2026. "Why Veil? Religious Headscarves and the Economic Role of Women." *Review of Economic Studies*, advance online publication. https://doi.org/10.1093/restud/rdag093
 
 Spenkuch, Jörg L., Edoardo Teso, and Guo Xu. 2023. "Ideology and Performance in Public Organizations." *Econometrica* 91 (4): 1171-1203. https://doi.org/10.3982/ecta20355
 
