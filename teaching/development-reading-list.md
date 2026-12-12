@@ -1,6 +1,6 @@
 # Reading List of Development Economics
 
-**Last updated:** 2026-12-05
+**Last updated:** 2026-12-13
 
 ## Growth
 
@@ -111,6 +111,8 @@ Fogel, Robert William. 1964. *Railroads and American Economic Growth*: Johns Hop
 González, Felipe, Josepa Miquel-Florensa, Mounu Prem, and Stéphane Straub. 2024. "The Dark Side of Infrastructure: Roads, Repression and Land in Authoritarian Paraguay." *Economic Journal* 135 (666): 653-669. https://doi.org/10.1093/ej/ueae087
 
 He, Guojun, Yang Xie, and Bing Zhang. 2020. "Expressways, GDP, and the Environment: The Case of China." *Journal of Development Economics* 145: 102485. https://doi.org/10.1016/j.jdeveco.2020.102485
+
+Heblich, Stephan, Stephen J. Redding, and Daniel M. Sturm. 2020. "The Making of the Modern Metropolis: Evidence from London." *Quarterly Journal of Economics* 135 (4): 2059–2133. https://doi.org/10.1093/qje/qjaa014
 
 Hjort, Jonas, and Jonas Poulsen. 2019. "The Arrival of Fast Internet and Employment in Africa." *American Economic Review* 109 (3): 1032-79. https://doi.org/10.1257/aer.20161385
 
@@ -796,6 +798,8 @@ Armand, Alex, Paul Atwell, and Joseph F. Gomes. 2020. "The Reach of Radio: Endin
 
 Bai, Ying, Ruixue Jia, and Jiaojiao Yang. 2023. "Web of Power: How Elite Networks Shaped War and Politics in China." *Quarterly Journal of Economics* 138(2): 1067–1108. https://doi.org/10.1093/qje/qjac041
 
+Baliga, Sandeep, and Tomas Sjöström. 2026. "Long Wars." *American Economic Review: Insights* 8 (2): 145–159. https://doi.org/10.1257/aeri.20240624
+
 Bauer, Michal, Christopher Blattman, Julie Chytilová, Joseph Henrich, Edward Miguel, and Tamar Mitts. 2016. "Can War Foster Cooperation?" *Journal of Economic Perspectives* 30 (3): 249–274. https://doi.org/10.1257/jep.30.3.249
 
 Bazzi, Samuel, and Christopher Blattman. 2014. "Economic Shocks and Conflict: Evidence from Commodity Prices." *American Economic Journal: Macroeconomics* 6 (4):1-38. https://doi.org/10.1257/mac.6.4.1
@@ -1153,6 +1157,8 @@ Giorcelli, Michela, and Bo Li. 2026. "Technology Transfer and Early Industrial D
 Goldstein, Markus, and Christopher Udry. 2008. "The Profits of Power: Land Rights and Agricultural Investment in Ghana." *Journal of Political Economy* 116 (6): 981–1022. https://doi.org/10.1086/595561
 
 Gottlieb, Charles, and Jan Grobovšek. 2019. Communal Land and Agricultural Productivity. *Journal of Development Economics* 138: 135-152. https://doi.org/10.1016/j.jdeveco.2018.11.001
+
+Heblich, Stephan, Stephen J. Redding, and Daniel M. Sturm. 2020. "The Making of the Modern Metropolis: Evidence from London." *Quarterly Journal of Economics* 135 (4): 2059–2133. https://doi.org/10.1093/qje/qjaa014
 
 Heblich, Stephan, Marlon Seror, Hao Xu, and Yanos Zylberberg. 2026. "Industrial Clusters in the Long Run: Evidence from Million-Rouble Plants in China." *Review of Economic Studies*, advance online publication. https://doi.org/10.1093/restud/rdag078
 
