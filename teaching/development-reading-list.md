@@ -312,6 +312,8 @@ Blattman, Christopher, Scott Gehlbach, and Zeyang Yu. 2025. "The Personalist Pen
 
 Blouin, Arthur, and Sharun W. Mukand. 2019. "Erasing Ethnicity? Propaganda, Nation Building, and Identity in Rwanda." *Journal of Political Economy* 127 (3): 1008–1062. https://doi.org/10.1086/701441
 
+Bosshart, Luis, and Matthias Weigand. 2026. "Crisis and Absolutism: A Design-Based Analysis of the Thirty Years War." *Quarterly Journal of Economics*, advance online publication. https://doi.org/10.1093/qje/qjag064
+
 Brückner, Markus, and Antonio Ciccone. 2011. "Rain and the Democratic Window of Opportunity." *Econometrica* 79 (3):923-947. https://doi.org/10.3982/ecta8183
 
 Brückner, Markus, Antonio Ciccone, and Andrea Tesei. 2011. "Oil Price Shocks, Income, and Democracy." *Review of Economics and Statistics* 94 (2):389-399. https://doi.org/10.1162/rest_a_00201
@@ -650,6 +652,8 @@ Besley, Timothy, and Torsten Persson. 2011. *Pillars of Prosperity: The Politica
 
 Blouin, Arthur, and Sharun W. Mukand. 2019. "Erasing Ethnicity? Propaganda, Nation Building, and Identity in Rwanda." *Journal of Political Economy* 127 (3): 1008–1062. https://doi.org/10.1086/701441
 
+Bosshart, Luis, and Matthias Weigand. 2026. "Crisis and Absolutism: A Design-Based Analysis of the Thirty Years War." *Quarterly Journal of Economics*, advance online publication. https://doi.org/10.1093/qje/qjag064
+
 Caprettini, Bruno, and Hans-Joachim Voth. 2023. "New Deal, New Patriots: How 1930s Government Spending Boosted Patriotism During World War II." *Quarterly Journal of Economics* 138(1): 465-513. https://doi.org/10.1093/qje/qjac028
 
 Chambru, Cédric, Emeric Henry, and Benjamin Marx. 2024. "The Dynamic Consequences of State Building: Evidence from the French Revolution." *American Economic Review*, 114 (11): 3578–3622. https://doi.org/10.1257/aer.20220110
@@ -829,6 +833,8 @@ Blattman, Christopher. 2022. *Why We Fight: The Roots of War and the Paths to Pe
 *Blattman, Christopher, and Edward Miguel. 2010. "Civil War." *Journal of Economic Literature* 48 (1):3-57. https://doi.org/10.1257/jel.48.1.3
 
 Blattman, Christopher, Julian C. Jamison, and Margaret Sheridan. 2017. "Reducing Crime and Violence: Experimental Evidence from Cognitive Behavioral Therapy in Liberia." *American Economic Review* 107 (4):1165-1206. https://doi.org/10.1257/aer.20150503
+
+Bosshart, Luis, and Matthias Weigand. 2026. "Crisis and Absolutism: A Design-Based Analysis of the Thirty Years War." *Quarterly Journal of Economics*, advance online publication. https://doi.org/10.1093/qje/qjag064
 
 Cagé, Julia, Anna Dagorret, Pauline Grosjean, and Saumitra Jha. 2023. "Heroes and Villains: The Effects of Heroism on Autocratic Values and Nazi Collaboration in France." *American Economic Review* 113 (7): 1888-1932. https://doi.org/10.1257/aer.20211509
 
