@@ -1,6 +1,6 @@
 # Reading List of Development Economics
 
-**Last updated:** 2026-12-13
+**Last updated:** 2026-12-31
 
 ## Growth
 
@@ -56,6 +56,8 @@ Henderson, J. Vernon; Adam Storeygard and David N. Weil. 2012. "Measuring Econom
 
 Hjort, Jonas, and Jonas Poulsen. 2019. "The Arrival of Fast Internet and Employment in Africa." *American Economic Review* 109 (3): 1032-79. https://doi.org/10.1257/aer.20161385
 
+Huo, Zhen, Xilin Yuan, and Xiaodong Zhu. 2026. "A Pendulum Model of Economic Growth." Working Paper.
+
 Jedwab, Remi, and Alexander Moradi. 2016. "The Permanent Effects of Transportation Revolutions in Poor Countries: Evidence from Africa." *Review of Economics and Statistics* 98 (2):268-284. https://doi.org/10.1162/rest_a_00540
 
 Krusell, Per, and Jose-Victor Rios-Rull. 1996. "Vested Interests in a Positive Theory of Stagnation and Growth." *Review of Economic Studies* 63 (2): 301. https://doi.org/10.2307/2297854
@@ -63,6 +65,8 @@ Krusell, Per, and Jose-Victor Rios-Rull. 1996. "Vested Interests in a Positive T
 Lagakos, David, and Michael E. Waugh. 2013. "Selection, Agriculture, and Cross-Country Productivity Differences." *American Economic Review*, 103(2): 948-80. https://doi.org/10.1257/aer.103.2.948
 
 Lane, Nathan. 2025. "Manufacturing Revolutions: Industrial Policy and Industrialization in South Korea." *Quarterly Journal of Economics* 140 (3): 1683–1741. https://doi.org/10.1093/qje/qjaf025
+
+Li, Xi, Xuewen Liu, Zhikun Lu, and Yong Wang. 2026. "A Model of China’s Economic Vertical Structure." *Journal of Public Economics* 259: 105662. https://doi.org/10.1016/j.jpubeco.2026.105662
 
 Lin, Justin Yifu. 1992. "Rural Reforms and Agricultural Growth in China." *American Economic Review* 82 (1): 34-51.
 
@@ -146,6 +150,8 @@ Kline, Patrick, and Enrico Moretti. 2014. "People, Places, and Public Policy: So
 
 Lane, Nathan. 2025. "Manufacturing Revolutions: Industrial Policy and Industrialization in South Korea." *Quarterly Journal of Economics* 140 (3): 1683–1741. https://doi.org/10.1093/qje/qjaf025
 
+Li, Xi, Xuewen Liu, Zhikun Lu, and Yong Wang. 2026. "A Model of China’s Economic Vertical Structure." *Journal of Public Economics* 259: 105662. https://doi.org/10.1016/j.jpubeco.2026.105662
+
 Lu, Fangwen, Weizeng Sun, and Jianfeng Wu. 2023. "Special Economic Zones and Human Capital Investment: 30 Years of Evidence from China." *American Economic Journal: Economic Policy* 15 (3): 35–64. https://doi.org/10.1257/pol.20200492
 
 Luo, Kaicheng, Shaoda Wang, and David Y. Yang. 2025. "Laboratories of Autocracy: Landscape of Central–Local Dynamics in China’s Policy Universe." NBER Working Paper 34219. https://doi.org/10.3386/w34219
@@ -209,6 +215,8 @@ Glaeser, Edward L., Rafael La Porta, Florencio Lopez-de-Silanes, and Andrei Shle
 Goldstein, Markus, and Christopher Udry. 2008. "The Profits of Power: Land Rights and Agricultural Investment in Ghana." *Journal of Political Economy* 116 (6): 981–1022. https://doi.org/10.1086/595561
 
 Hassan, Mai, Daniel Mattingly, and Elizabeth R. Nugent. 2022. "Political Control." *Annual Review of Political Science* 25: 155-174. https://doi.org/10.1146/annurev-polisci-051120-013321
+
+Huo, Zhen, Xilin Yuan, and Xiaodong Zhu. 2026. "A Pendulum Model of Economic Growth." Working Paper.
 
 Krusell, Per, and Jose-Victor Rios-Rull. 1996. "Vested Interests in a Positive Theory of Stagnation and Growth." *Review of Economic Studies* 63 (2): 301. https://doi.org/10.2307/2297854
 
@@ -311,6 +319,8 @@ Bidner, Chris and Patrick Francois. 2013. "The Emergence of Political Accountabi
 Blattman, Christopher, Scott Gehlbach, and Zeyang Yu. 2025. "The Personalist Penalty: Varieties of Autocracy and Economic Growth." NBER Working Paper 34093. https://doi.org/10.3386/w34093
 
 Blouin, Arthur, and Sharun W. Mukand. 2019. "Erasing Ethnicity? Propaganda, Nation Building, and Identity in Rwanda." *Journal of Political Economy* 127 (3): 1008–1062. https://doi.org/10.1086/701441
+
+Bosshart, Luis, and Matthias Weigand. 2026. "Crisis and Absolutism: A Design-Based Analysis of the Thirty Years War." *Quarterly Journal of Economics*, advance online publication. https://doi.org/10.1093/qje/qjag064
 
 Brückner, Markus, and Antonio Ciccone. 2011. "Rain and the Democratic Window of Opportunity." *Econometrica* 79 (3):923-947. https://doi.org/10.3982/ecta8183
 
@@ -650,6 +660,8 @@ Besley, Timothy, and Torsten Persson. 2011. *Pillars of Prosperity: The Politica
 
 Blouin, Arthur, and Sharun W. Mukand. 2019. "Erasing Ethnicity? Propaganda, Nation Building, and Identity in Rwanda." *Journal of Political Economy* 127 (3): 1008–1062. https://doi.org/10.1086/701441
 
+Bosshart, Luis, and Matthias Weigand. 2026. "Crisis and Absolutism: A Design-Based Analysis of the Thirty Years War." *Quarterly Journal of Economics*, advance online publication. https://doi.org/10.1093/qje/qjag064
+
 Caprettini, Bruno, and Hans-Joachim Voth. 2023. "New Deal, New Patriots: How 1930s Government Spending Boosted Patriotism During World War II." *Quarterly Journal of Economics* 138(1): 465-513. https://doi.org/10.1093/qje/qjac028
 
 Chambru, Cédric, Emeric Henry, and Benjamin Marx. 2024. "The Dynamic Consequences of State Building: Evidence from the French Revolution." *American Economic Review*, 114 (11): 3578–3622. https://doi.org/10.1257/aer.20220110
@@ -829,6 +841,8 @@ Blattman, Christopher. 2022. *Why We Fight: The Roots of War and the Paths to Pe
 *Blattman, Christopher, and Edward Miguel. 2010. "Civil War." *Journal of Economic Literature* 48 (1):3-57. https://doi.org/10.1257/jel.48.1.3
 
 Blattman, Christopher, Julian C. Jamison, and Margaret Sheridan. 2017. "Reducing Crime and Violence: Experimental Evidence from Cognitive Behavioral Therapy in Liberia." *American Economic Review* 107 (4):1165-1206. https://doi.org/10.1257/aer.20150503
+
+Bosshart, Luis, and Matthias Weigand. 2026. "Crisis and Absolutism: A Design-Based Analysis of the Thirty Years War." *Quarterly Journal of Economics*, advance online publication. https://doi.org/10.1093/qje/qjag064
 
 Cagé, Julia, Anna Dagorret, Pauline Grosjean, and Saumitra Jha. 2023. "Heroes and Villains: The Effects of Heroism on Autocratic Values and Nazi Collaboration in France." *American Economic Review* 113 (7): 1888-1932. https://doi.org/10.1257/aer.20211509
 
@@ -1656,6 +1670,8 @@ Huang, Wei. Xiaoyan Lei, and Yaohui Zhao. 2016. One-Child Policy and the Rise of
 
 Huang, Zhangkai, Lixing Li, Guangrong Ma, and Lixin Colin Xu. 2017. "Hayek, Local Information, and Commanding Heights: Decentralizing State-Owned Enterprises in China." *American Economic Review*, 107 (8): 2455-78. https://doi.org/10.1257/aer.20150592
 
+Huo, Zhen, Xilin Yuan, and Xiaodong Zhu. 2026. "A Pendulum Model of Economic Growth." Working Paper.
+
 Imbert, Clément, Marlon Seror, Yifan Zhang, and Yanos Zylberberg. 2022. "Migrants and Firms: Evidence from China." *American Economic Review* 112 (6): 1885–1914. https://doi.org/10.1257/aer.20191234
 
 Jia, Ruixue. 2014. "The Legacies of Forced Freedom: China's Treaty Ports." *Review of Economics and Statistics* 96 (4):596-608. https://doi.org/10.1162/rest_a_00458
@@ -1685,6 +1701,8 @@ Li, Hongbin, Prashant Loyalka, Scott Rozelle, and Binzhen Wu. 2017. “Human Cap
 Li, Hongbin, Sai Luo, and Yang Wang. 2025. "Curriculum, Political Participation, and Career Choice." *Review of Economics and Statistics*, advance online publication. https://doi.org/10.1162/rest.a.285
 
 Li, Pei, Yi Lu, and Jin Wang. 2016. "Does Flattening Government Improve Economic Performance? Evidence from China." *Journal of Development Economics* 123:18-37. https://doi.org/10.1016/j.jdeveco.2016.07.002
+
+Li, Xi, Xuewen Liu, Zhikun Lu, and Yong Wang. 2026. "A Model of China’s Economic Vertical Structure." *Journal of Public Economics* 259: 105662. https://doi.org/10.1016/j.jpubeco.2026.105662
 
 Li, Xing, Chong Liu, Xi Weng, and Li-An Zhou. 2019. "Target setting in tournaments: theory and evidence from China." *The Economic Journal* 129 (623): 2888-2915. https://doi.org/10.1093/ej/uez018
 
